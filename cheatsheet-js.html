@@ -1,0 +1,379 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Guía rápida de JavaScript con ejemplos prácticos.">
+
+    <title>Cheatsheet JavaScript | JR</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <div id="app">
+
+        <div id="header"></div>
+
+        <main class="cheatsheet-page">
+
+            <h1>Guía rápida de JavaScript</h1>
+
+            <p>
+                Aprende a crear páginas web dinámicas,
+                interactivas y conectadas a servicios externos.
+            </p>
+
+            <nav class="cheatsheet-nav" aria-label="Índice JavaScript">
+
+                <a href="#variables">Variables</a>
+                <a href="#condicionales">Condicionales</a>
+                <a href="#funciones">Funciones</a>
+                <a href="#arrays">Arrays</a>
+                <a href="#objetos">Objetos</a>
+                <a href="#dom">DOM</a>
+                <a href="#eventos">Eventos</a>
+                <a href="#localstorage">LocalStorage</a>
+                <a href="#promesas">Promesas</a>
+                <a href="#fetch">Fetch API</a>
+
+            </nav>
+
+            <!-- 1. Variables -->
+
+            <section id="variables">
+
+                <h2>1. Variables y tipos de datos</h2>
+
+                <p>
+                    Las variables permiten almacenar información
+                    para utilizarla durante la ejecución del programa.
+                </p>
+
+                <pre><code>const nombre = "Juanan";
+let edad = 45;
+const estudiante = true;
+const precio = 19.99;
+const datos = null;
+
+console.log(typeof nombre);
+console.log(typeof edad);
+
+edad = edad + 1;</code></pre>
+
+            </section>
+
+            <!-- 2. Condicionales -->
+
+            <section id="condicionales">
+
+                <h2>2. Condicionales y bucles</h2>
+
+                <p>
+                    Permiten tomar decisiones y repetir
+                    instrucciones automáticamente.
+                </p>
+
+                <pre><code>const edad = 18;
+
+if (edad &gt;= 18) {
+    console.log("Mayor de edad");
+} else {
+    console.log("Menor de edad");
+}
+
+for (let i = 0; i &lt; 5; i++) {
+    console.log(i);
+}</code></pre>
+
+            </section>
+
+            <!-- 3. Funciones -->
+
+            <section id="funciones">
+
+                <h2>3. Funciones</h2>
+
+                <p>
+                    Las funciones permiten agrupar instrucciones
+                    y reutilizar código.
+                </p>
+
+                <pre><code>function sumar(a, b) {
+    return a + b;
+}
+
+console.log(sumar(5, 3));
+
+// Función flecha
+
+const multiplicar = (a, b) =&gt; a * b;
+
+console.log(multiplicar(4, 2));</code></pre>
+
+            </section>
+
+            <!-- 4. Arrays -->
+
+            <section id="arrays">
+
+                <h2>4. Arrays y métodos</h2>
+
+                <p>
+                    Los arrays permiten almacenar colecciones
+                    de datos y trabajar con sus elementos.
+                </p>
+
+                <pre><code>const numeros = [10, 20, 30, 40];
+
+// Añadir un elemento
+numeros.push(50);
+
+// Recorrer
+numeros.forEach(numero =&gt; {
+    console.log(numero);
+});
+
+// Transformar
+const dobles = numeros.map(n =&gt; n * 2);
+
+// Filtrar
+const mayores = numeros.filter(n =&gt; n &gt; 25);
+
+// Reducir
+const total = numeros.reduce(
+    (acumulador, n) =&gt; acumulador + n, 0
+);
+
+console.log(total);</code></pre>
+
+            </section>
+
+            <!-- 5. Objetos -->
+
+            <section id="objetos">
+
+                <h2>5. Objetos, Spread y Destructuring</h2>
+
+                <p>
+                    Los objetos permiten agrupar información
+                    mediante propiedades y valores.
+                </p>
+
+                <pre><code>const alumno = {
+    nombre: "Juanan",
+    curso: "Full Stack",
+    activo: true
+};
+
+console.log(alumno.nombre);
+
+// Desestructuración
+const { nombre, curso } = alumno;
+
+// Spread Operator
+const nuevoAlumno = {
+    ...alumno,
+    nivel: "Intermedio"
+};
+
+console.log(nuevoAlumno);</code></pre>
+
+            </section>
+
+            <!-- 6. DOM -->
+
+            <section id="dom">
+
+                <h2>6. Manipulación del DOM</h2>
+
+                <p>
+                    El DOM permite acceder y modificar
+                    los elementos de una página web.
+                </p>
+
+                <pre><code>const titulo = document.getElementById("titulo");
+
+const tarjetas = document.querySelectorAll(".tarjeta");
+
+titulo.textContent = "JR Portfolio";
+
+titulo.style.color = "red";
+
+titulo.classList.add("destacado");
+
+// Crear elementos
+
+const parrafo = document.createElement("p");
+
+parrafo.textContent = "Nuevo contenido";
+
+document.body.appendChild(parrafo);</code></pre>
+
+            </section>
+
+            <!-- 7. Eventos -->
+
+            <section id="eventos">
+
+                <h2>7. Eventos</h2>
+
+                <p>
+                    Los eventos permiten reaccionar a las
+                    acciones realizadas por el usuario.
+                </p>
+
+                <pre><code>const boton = document.getElementById("boton");
+
+boton.addEventListener("click", () =&gt; {
+
+    console.log("Botón pulsado");
+
+});
+
+// Evento de formulario
+
+const formulario = document.querySelector("form");
+
+formulario.addEventListener("submit", (event) =&gt; {
+
+    event.preventDefault();
+
+    console.log("Formulario enviado");
+
+});</code></pre>
+
+            </section>
+
+            <!-- 8. LocalStorage -->
+
+            <section id="localstorage">
+
+                <h2>8. LocalStorage</h2>
+
+                <p>
+                    LocalStorage permite guardar información
+                    en el navegador incluso después de cerrar
+                    o recargar la página.
+                </p>
+
+                <pre><code>// Guardar un texto
+localStorage.setItem("tema", "dark");
+
+// Recuperar un texto
+const tema = localStorage.getItem("tema");
+
+// Guardar un objeto
+const usuario = {
+    nombre: "Juanan",
+    activo: true
+};
+
+localStorage.setItem(
+    "usuario",
+    JSON.stringify(usuario)
+);
+
+// Recuperar un objeto
+const datos = JSON.parse(
+    localStorage.getItem("usuario")
+);
+
+// Eliminar un dato
+localStorage.removeItem("usuario");</code></pre>
+
+            </section>
+
+            <!-- 9. Promesas -->
+
+            <section id="promesas">
+
+                <h2>9. Promesas y Async/Await</h2>
+
+                <p>
+                    Las promesas permiten gestionar operaciones
+                    asíncronas sin bloquear la ejecución.
+                </p>
+
+                <pre><code>function esperar(ms) {
+
+    return new Promise(resolve =&gt; {
+
+        setTimeout(() =&gt; {
+            resolve("Operación completada");
+        }, ms);
+
+    });
+
+}
+
+async function iniciar() {
+
+    const resultado = await esperar(2000);
+
+    console.log(resultado);
+
+}
+
+iniciar();</code></pre>
+
+            </section>
+
+            <!-- 10. Fetch API -->
+
+            <section id="fetch">
+
+                <h2>10. Fetch API</h2>
+
+                <p>
+                    Fetch permite realizar peticiones HTTP
+                    y obtener información de servicios externos.
+                </p>
+
+                <pre><code>async function obtenerDatos() {
+
+    try {
+
+        const respuesta = await fetch(
+            "https://jsonplaceholder.typicode.com/users"
+        );
+
+        if (!respuesta.ok) {
+            throw new Error("Error HTTP");
+        }
+
+        const datos = await respuesta.json();
+
+        console.log(datos);
+
+    } catch (error) {
+
+        console.error(error.message);
+
+    }
+
+}
+
+obtenerDatos();</code></pre>
+
+            </section>
+
+            <a href="./index.html">Volver al inicio</a>
+
+        </main>
+
+        <div id="footer"></div>
+
+    </div>
+
+    <script type="module" src="./js/main.js"></script>
+
+</body>
+</html>

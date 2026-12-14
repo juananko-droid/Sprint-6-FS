@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Guía rápida de HTML5 con ejemplos prácticos.">
+
+    <title>Cheatsheet HTML5 | JR</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <div id="app">
+
+        <div id="header"></div>
+
+        <main class="cheatsheet-page">
+
+            <h1>Guía rápida de HTML5</h1>
+
+            <p>
+                Aprende las etiquetas fundamentales de HTML5
+                con ejemplos prácticos de desarrollo web.
+            </p>
+
+            <!-- Navegación interna -->
+
+            <nav class="cheatsheet-nav" aria-label="Índice HTML">
+
+                <a href="#estructura">Estructura</a>
+                <a href="#semantica">Semántica</a>
+                <a href="#etiquetas">Etiquetas</a>
+                <a href="#formularios">Formularios</a>
+                <a href="#multimedia">Multimedia</a>
+                <a href="#accesibilidad">Accesibilidad</a>
+
+            </nav>
+
+            <!-- 1. Estructura básica -->
+
+            <section id="estructura">
+
+                <h2>1. Estructura básica</h2>
+
+                <p>
+                    HTML define la estructura y el contenido
+                    de una página web.
+                </p>
+
+                <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="es"&gt;
+    &lt;head&gt;
+        &lt;meta charset="UTF-8"&gt;
+        &lt;title&gt;Mi página web&lt;/title&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;h1&gt;Hola mundo&lt;/h1&gt;
+    &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+            </section>
+
+            <!-- 2. HTML semántico -->
+
+            <section id="semantica">
+
+                <h2>2. Etiquetas semánticas</h2>
+
+                <p>
+                    Las etiquetas semánticas permiten identificar
+                    la función de cada parte de una página.
+                </p>
+
+                <pre><code>&lt;header&gt;Encabezado&lt;/header&gt;
+&lt;nav&gt;Menú de navegación&lt;/nav&gt;
+&lt;main&gt;
+    &lt;section&gt;
+        &lt;article&gt;Contenido&lt;/article&gt;
+    &lt;/section&gt;
+    &lt;aside&gt;Contenido adicional&lt;/aside&gt;
+&lt;/main&gt;
+&lt;footer&gt;Pie de página&lt;/footer&gt;</code></pre>
+
+            </section>
+
+            <!-- 3. Etiquetas básicas -->
+
+            <section id="etiquetas">
+
+                <h2>3. Textos, enlaces y listas</h2>
+
+                <p>
+                    Los encabezados, párrafos, enlaces y listas
+                    permiten organizar la información.
+                </p>
+
+                <pre><code>&lt;h1&gt;Título principal&lt;/h1&gt;
+&lt;h2&gt;Subtítulo&lt;/h2&gt;
+&lt;p&gt;Un párrafo de texto&lt;/p&gt;
+&lt;strong&gt;Texto importante&lt;/strong&gt;
+&lt;em&gt;Texto enfatizado&lt;/em&gt;
+
+&lt;a href="https://github.com"&gt;GitHub&lt;/a&gt;
+
+&lt;ul&gt;
+    &lt;li&gt;HTML&lt;/li&gt;
+    &lt;li&gt;CSS&lt;/li&gt;
+    &lt;li&gt;JavaScript&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+
+            </section>
+
+            <!-- 4. Formularios -->
+
+            <section id="formularios">
+
+                <h2>4. Formularios</h2>
+
+                <p>
+                    Los formularios permiten recoger
+                    información del usuario.
+                </p>
+
+                <pre><code>&lt;form&gt;
+
+    &lt;label for="nombre"&gt;Nombre&lt;/label&gt;
+
+    &lt;input type="text"
+           id="nombre"
+           name="nombre"
+           required&gt;
+
+    &lt;label for="email"&gt;Correo electrónico&lt;/label&gt;
+
+    &lt;input type="email"
+           id="email"
+           name="email"
+           required&gt;
+
+    &lt;button type="submit"&gt;Enviar&lt;/button&gt;
+
+&lt;/form&gt;</code></pre>
+
+            </section>
+
+            <!-- 5. Multimedia -->
+
+            <section id="multimedia">
+
+                <h2>5. Imágenes, audio y vídeo</h2>
+
+                <p>
+                    HTML5 permite incorporar contenido multimedia
+                    de forma nativa.
+                </p>
+
+                <pre><code>&lt;img src="imagen.jpg"
+     alt="Descripción de la imagen"
+     loading="lazy"&gt;
+
+&lt;audio controls src="musica.mp3"&gt;
+&lt;/audio&gt;
+
+&lt;video controls width="320"&gt;
+    &lt;source src="video.mp4" type="video/mp4"&gt;
+&lt;/video&gt;</code></pre>
+
+            </section>
+
+            <!-- 6. Accesibilidad -->
+
+            <section id="accesibilidad">
+
+                <h2>6. Accesibilidad web</h2>
+
+                <p>
+                    Una página accesible permite que todas las
+                    personas puedan utilizar su contenido.
+                </p>
+
+                <pre><code>&lt;img src="logo.png" alt="Logo JR"&gt;
+
+&lt;button aria-label="Abrir menú"&gt;
+    ☰
+&lt;/button&gt;
+
+&lt;label for="usuario"&gt;Usuario&lt;/label&gt;
+&lt;input id="usuario" name="usuario" type="text"&gt;
+
+&lt;a href="#estructura"&gt;
+    Volver a estructura básica
+&lt;/a&gt;</code></pre>
+
+            </section>
+
+            <a href="./index.html">Volver al inicio</a>
+
+        </main>
+
+        <div id="footer"></div>
+
+    </div>
+
+    <script type="module" src="./js/main.js"></script>
+
+</body>
+</html>

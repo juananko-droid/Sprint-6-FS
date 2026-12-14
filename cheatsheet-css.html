@@ -1,0 +1,273 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Guía rápida de CSS3 con ejemplos prácticos.">
+
+    <title>Cheatsheet CSS3 | JR</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <div id="app">
+
+        <div id="header"></div>
+
+        <main class="cheatsheet-page">
+
+            <h1>Guía rápida de CSS3</h1>
+
+            <p>
+                Aprende a diseñar páginas web modernas,
+                atractivas y adaptables a cualquier dispositivo.
+            </p>
+
+            <nav class="cheatsheet-nav" aria-label="Índice CSS">
+
+                <a href="#selectores">Selectores</a>
+                <a href="#box-model">Box Model</a>
+                <a href="#flexbox">Flexbox</a>
+                <a href="#grid">Grid</a>
+                <a href="#position">Position</a>
+                <a href="#transiciones">Transiciones</a>
+                <a href="#animaciones">Animaciones</a>
+                <a href="#responsive">Responsive</a>
+
+            </nav>
+
+            <!-- 1. Selectores -->
+
+            <section id="selectores">
+
+                <h2>1. Selectores CSS</h2>
+
+                <p>
+                    Los selectores permiten identificar
+                    los elementos HTML que queremos modificar.
+                </p>
+
+                <pre><code>/* Selector de etiqueta */
+p {
+    color: blue;
+}
+
+/* Selector de clase */
+.tarjeta {
+    background-color: white;
+}
+
+/* Selector de identificador */
+#header {
+    background-color: black;
+}
+
+/* Selector descendiente */
+nav a {
+    text-decoration: none;
+}
+
+/* Pseudoclase */
+a:hover {
+    color: red;
+}</code></pre>
+
+            </section>
+
+            <!-- 2. Box Model -->
+
+            <section id="box-model">
+
+                <h2>2. Box Model</h2>
+
+                <p>
+                    Cada elemento HTML es una caja formada
+                    por contenido, padding, border y margin.
+                </p>
+
+                <pre><code>.tarjeta {
+    width: 300px;
+    padding: 20px;
+    border: 2px solid black;
+    margin: 15px;
+    box-sizing: border-box;
+}</code></pre>
+
+            </section>
+
+            <!-- 3. Flexbox -->
+
+            <section id="flexbox">
+
+                <h2>3. Flexbox</h2>
+
+                <p>
+                    Flexbox permite distribuir elementos
+                    en una fila o columna.
+                </p>
+
+                <pre><code>.contenedor {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}</code></pre>
+
+            </section>
+
+            <!-- 4. Grid -->
+
+            <section id="grid">
+
+                <h2>4. CSS Grid</h2>
+
+                <p>
+                    Grid permite organizar elementos
+                    mediante filas y columnas.
+                </p>
+
+                <pre><code>.contenedor {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}</code></pre>
+
+            </section>
+
+            <!-- 5. Position -->
+
+            <section id="position">
+
+                <h2>5. Posicionamiento</h2>
+
+                <p>
+                    La propiedad position controla
+                    cómo se posicionan los elementos.
+                </p>
+
+                <pre><code>.contenedor {
+    position: relative;
+}
+
+.elemento {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.menu {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}</code></pre>
+
+            </section>
+
+            <!-- 6. Transiciones -->
+
+            <section id="transiciones">
+
+                <h2>6. Transiciones y transformaciones</h2>
+
+                <p>
+                    Las transiciones permiten realizar
+                    cambios visuales de forma progresiva.
+                </p>
+
+                <pre><code>.tarjeta {
+    transition: transform 0.3s ease,
+                background-color 0.3s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px) scale(1.05);
+    background-color: lightblue;
+}</code></pre>
+
+            </section>
+
+            <!-- 7. Animaciones -->
+
+            <section id="animaciones">
+
+                <h2>7. Animaciones CSS</h2>
+
+                <p>
+                    Las animaciones permiten modificar
+                    propiedades mediante fotogramas clave.
+                </p>
+
+                <pre><code>@keyframes movimiento {
+
+    0% {
+        transform: translateX(0);
+    }
+
+    50% {
+        transform: translateX(100px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+
+}
+
+.circulo {
+    animation: movimiento 2s infinite;
+}</code></pre>
+
+            </section>
+
+            <!-- 8. Responsive -->
+
+            <section id="responsive">
+
+                <h2>8. Diseño responsive</h2>
+
+                <p>
+                    Las media queries permiten adaptar
+                    el diseño al tamaño de la pantalla.
+                </p>
+
+                <pre><code>.contenedor {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+@media (max-width: 768px) {
+
+    .contenedor {
+        grid-template-columns: 1fr;
+    }
+
+    .cheatsheet-nav {
+        display: none;
+    }
+
+}</code></pre>
+
+            </section>
+
+            <a href="./index.html">Volver al inicio</a>
+
+        </main>
+
+        <div id="footer"></div>
+
+    </div>
+
+    <script type="module" src="./js/main.js"></script>
+
+</body>
+</html>
